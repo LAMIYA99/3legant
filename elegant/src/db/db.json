@@ -1,0 +1,40 @@
+{
+    "products": [
+      {
+        "id": 1,
+        "name": "Skullcandy - Crusher ANC 2 Wireless Headphones",
+        "price": 299.99,
+        "image": "/elegant/src/assets/Image Placeholder.png"
+      },
+      {
+        "id": 2,
+        "name": "Sony WH-1000XM5 Wireless Noise-Canceling Headphones",
+        "price": 399.99,
+         "image": "/elegant/src/assets/Image Placeholder.png"
+      },
+      {
+        "id": 3,
+        "name": "Apple AirPods Max",
+        "price": 549.99,
+      "image": "/elegant/src/assets/Image Placeholder.png"
+      },
+      {
+        "id": 4,
+        "name": "Bose QuietComfort 45",
+        "price": 329.99,
+      "image": "/elegant/src/assets/Image Placeholder.png"
+      },
+      {
+        "id": 5,
+        "name": "Sennheiser Momentum 4",
+        "price": 349.99,
+            "image": "/elegant/src/assets/Image Placeholder.png"
+      },
+      {
+        "id": 6,
+        "name": "Beats Studio Pro",
+        "price": 299.95,
+      "image": "/elegant/src/assets/Image Placeholder.png"
+      }
+    ]
+  }
