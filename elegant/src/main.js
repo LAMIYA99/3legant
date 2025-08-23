@@ -1,4 +1,3 @@
-
 var API_URL = "http://localhost:3000/products"; 
 var WRAPPER = document.querySelector(".mySwiper .swiper-wrapper");
 var swiperInstance = null;
@@ -69,7 +68,7 @@ function loadProducts() {
       initSwiper();
     })
     .catch(function (err) {
-      console.error("Məhsulları yükləmək mümkün olmadı:", err);
+      console.error("errorrrr", err);
     });
 }
 
